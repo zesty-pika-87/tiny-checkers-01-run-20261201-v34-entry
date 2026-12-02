@@ -8,7 +8,7 @@ FA=0x101010101010101;FH=FA<<7;M=(1<<64)-1
 SP=[[(d,s+d)for d in(7,9,-7,-9)if 0<=s+d<64 and abs((s+d)%8-s%8)==1]for s in range(64)]
 JP=[[(d,m,m+d)for d,m in SP[s]if 0<=m+d<64 and abs((m+d)%8-m%8)==1]for s in range(64)]
 CB=(0,3,6,8,8,6,3,0)
-N=[0];TT={};HH=[0]*4096;BUD=35000 ;I=-10**9   
+N=[0];TT={};HH=[0]*4096;BUD=35000  ;I=-10**9   
 class T(Exception):pass
 def nm(s):return chr(97+s%8)+str(s//8+1)
 def pr(s):
